@@ -2,6 +2,18 @@ Welcome to the chargen wiki!
 
 ## Todo & Ideas
 
+### Schemas
+Sketch on ideas for a schema:
+
+```
+{
+  [
+    attribute: {
+    }
+  ]
+}
+```
+
 ### Rule expressions
 
 ```
