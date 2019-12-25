@@ -8,10 +8,10 @@ Welcome to the chargen wiki!
 
 ### Form elements
 
-`<Attribute>`: An integer based value (min, max, step) along with a format (e.g. the value 1 can be represented as `1d6` or `1T6` or `1 point`). The input should support number input or a selector.
-`<Level>`: An integer based value as above, but represented as a line of checkboxes that shows a level.
-`<Text>`: A free text element, connected to a free text attribute.
-`<Check>`: A checkbox that represents a boolean flag.
-`<Select>`: Select a value from a list. Auto-complete/search content as the list can be long. Can have a `random` flag which will not let the user choose but will randomly pick one.
-`<StateBox>`: A checbox that can have multiple states apart from checked or not. Includes left-diagonal, right diagonal, crossed, filled, etc. These states should be matched to an enum.
+* `<Attribute>`: An integer based value (min, max, step) along with a format (e.g. the value 1 can be represented as `1d6` or `1T6` or `1 point`). The input should support number input or a selector.
+* `<Level>`: An integer based value as above, but represented as a line of checkboxes that shows a level.
+* `<Text>`: A free text element, connected to a free text attribute.
+* `<Check>`: A checkbox that represents a boolean flag.
+* `<Select>`: Select a value from a list. Auto-complete/search content as the list can be long. Can have a `random` flag which will not let the user choose but will randomly pick one.
+* `<StateBox>`: A checkbox that can have multiple states apart from checked or not. Includes left-diagonal, right diagonal, crossed, filled, etc. These states should be matched to an enum.
 
