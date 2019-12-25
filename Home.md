@@ -8,8 +8,40 @@ Sketch on ideas for a schema:
 ```
 {
   [
-    attribute: {
-    }
+    {
+    	key: grundegenskap,
+    	name: Grundegenskap,
+    	type: int,
+    	min: 3,
+    	max: 18
+    	attributes: [
+    		{
+    			key: strength,
+    			name: Strength
+    		},
+    		{
+    			key: dexterity,
+    			name: Dexterity
+
+    		}
+    	]
+    },
+    	key: fardighet,
+    	name: Färdighet,
+    	type: int,
+    	initial
+    	attributes: [
+    		{
+    			key: svard,
+    			name: Svärd,
+    			tags: ["strid"]
+    		},
+    		{
+    			key: dexterity,
+    			name: Dexterity
+
+    		}
+    	]
   ]
 }
 ```
