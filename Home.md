@@ -4,7 +4,14 @@ Welcome to the chargen wiki!
 
 ### Rule expressions
 
+```
+$strength +1
+$money +1d6x100 (d6 evaluates to a dice function, e.g. random number)
 
+any(#battleskill) +1
+[ expr | expr2 | expr 3 ] (choose 1 from list)
+
+```
 
 ### Form elements
 
@@ -14,4 +21,3 @@ Welcome to the chargen wiki!
 * `<Check>`: A checkbox that represents a boolean flag.
 * `<Select>`: Select a value from a list. Auto-complete/search content as the list can be long. Can have a `random` flag which will not let the user choose but will randomly pick one.
 * `<StateBox>`: A checkbox that can have multiple states apart from checked or not. Includes left-diagonal, right diagonal, crossed, filled, etc. These states should be matched to an enum.
-
